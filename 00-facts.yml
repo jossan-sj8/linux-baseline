@@ -1,0 +1,21 @@
+- hosts: lab
+  gather_facts: true
+  tasks:
+    - name: mostrar el nombre del host
+      debug: 
+        var: ansible_facts['hostname']  
+    - name: mostrar distribucion
+      debug: 
+        var: ansible_facts['distribution']
+    - name: mostrar memoria total
+      debug:
+        var: ansible_facts['memtotal_mb']
+    - name: mostrar v-kernel
+      debug:
+        var: ansible_facts['kernel']
+    - name: mostrar cpu
+      debug:
+        var: ansible_facts['processor_vcpus']
+    - name: mostrar ipv4
+      debug:
+        var: ansible_facts['default_ipv4']['address']      
